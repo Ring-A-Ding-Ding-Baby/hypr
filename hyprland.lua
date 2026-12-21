@@ -81,12 +81,4 @@ hl.config({
 })
 
 -- DMS Include Configs
-require("dms.binds")
-require("dms.binds-user")
-require("dms.animations")
-require("dms.layout")
-require("dms.windowrules")
-require("dms.cursor")
-require("dms.outputs")
-require("dms.input")
-require("dms.colors")
+require("./dms/*")
